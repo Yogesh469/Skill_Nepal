@@ -11,6 +11,7 @@ import { Routes ,Route } from 'react-router'
 import Footer from './Components/Footer'
 import UserProfile from './Pages/UserProfile'
 import GenerateRoadmap from './Pages/GenerateRoadmap'
+import PaymentVerify from './Pages/paymentVerify'
 
 const App = () => {
   return (
@@ -27,6 +28,7 @@ const App = () => {
         <Route path="/register" element={<Register />} />
         <Route path="/user-profile" element={<UserProfile />} />
         <Route path="/generate-roadmap" element={<GenerateRoadmap />} />
+        <Route path="/payment/verify" element={<PaymentVerify />} />
       </Routes>
 
       <Footer />

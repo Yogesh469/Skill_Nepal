@@ -36,7 +36,7 @@ const PaymentSchema = new mongoose.Schema({
         unique: true
     },
 
-    billingCycle: {
+    billingcycle: {
         type: String,
         enum: ["Monthly", "Yearly"],
         required: true
