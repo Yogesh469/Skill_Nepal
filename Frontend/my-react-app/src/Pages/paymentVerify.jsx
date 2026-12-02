@@ -27,7 +27,7 @@ const PaymentVerify = () => {
                 }
 
                 const response = await axios.post(
-                    "http://localhost:9000/paymentapi/verify",
+                    "https://skill-nepal-backend.vercel.app/paymentapi/verify",
                     { pidx },
                     { withCredentials: true }
                 );

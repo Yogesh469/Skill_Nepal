@@ -172,7 +172,7 @@ const Register = () => {
                 try {
 
                   const res = await axios.post(
-                    "http://localhost:9000/Authapi/Reguser",
+                    "https://skill-nepal-backend.vercel.app/Authapi/Reguser",
                     {
                       name: values.name.trim(),
                       email: values.email.trim().toLowerCase(),

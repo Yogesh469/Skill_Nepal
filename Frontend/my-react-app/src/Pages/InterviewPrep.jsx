@@ -49,7 +49,7 @@ const InterviewPrep = () => {
       setAnswers([]);
 
       const res = await axios.post(
-        "http://localhost:9000/interviewapi/generate",
+        "https://skill-nepal-backend.vercel.app/interviewapi/generate",
         {
           jobRole,
           difficulty,
@@ -113,7 +113,7 @@ const InterviewPrep = () => {
       }));
 
       const res = await axios.post(
-        "http://localhost:9000/interviewapi/evaluate",
+        "https://skill-nepal-backend.vercel.app/interviewapi/evaluate",
         {
           interviewId: generatedInterview._id,
           answers: submittedAnswers,

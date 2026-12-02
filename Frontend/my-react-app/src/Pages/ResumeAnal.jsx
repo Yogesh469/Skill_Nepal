@@ -91,7 +91,7 @@ const ResumeAnal = () => {
       formData.append("resume", selectedFile);
 
       const response = await axios.post(
-        "http://localhost:9000/resumeanalapi/analyze",
+        "https://skill-nepal-backend.vercel.app/resumeanalapi/analyze",
         formData,
         {
           withCredentials: true,

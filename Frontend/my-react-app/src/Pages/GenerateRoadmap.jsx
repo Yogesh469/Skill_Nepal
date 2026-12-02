@@ -158,7 +158,7 @@ const GenerateRoadmap = () => {
                                     setRoadmap("");
 
                                     const res = await axios.post(
-                                        "http://localhost:9000/roadmapapi/generate",
+                                        "https://skill-nepal-backend.vercel.app/roadmapapi/generate",
                                         values,
                                         {
                                             withCredentials: true

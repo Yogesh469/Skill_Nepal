@@ -118,7 +118,7 @@ const Pricing = () => {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:9000/paymentapi/initiate",
+        "https://skill-nepal-backend.vercel.app/paymentapi/initiate",
         {
           plan: plan.name,
           billingcycle: billingcycle,

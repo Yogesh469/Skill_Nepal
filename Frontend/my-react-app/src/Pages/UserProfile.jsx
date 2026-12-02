@@ -53,7 +53,7 @@ const UserProfile = () => {
                 setRoadmapError("");
 
                 const res = await axios.get(
-                    "http://localhost:9000/roadmapapi/my-roadmaps",
+                    "https://skill-nepal-backend.vercel.app/roadmapapi/my-roadmaps",
                     {
                         withCredentials: true
                     }
@@ -91,7 +91,7 @@ const UserProfile = () => {
                 setResumeError("");
 
                 const res = await axios.get(
-                    "http://localhost:9000/resumeanalapi/my-resume",
+                    "https://skill-nepal-backend.vercel.app/resumeanalapi/my-resume",
                     {
                         withCredentials: true
                     }
@@ -129,7 +129,7 @@ const UserProfile = () => {
                 setInterviewError("");
 
                 const res = await axios.get(
-                    "http://localhost:9000/interviewapi/my-interviews",
+                    "https://skill-nepal-backend.vercel.app/interviewapi/my-interviews",
                     {
                         withCredentials: true
                     }
@@ -171,7 +171,7 @@ const UserProfile = () => {
         try {
 
             await axios.delete(
-                `http://localhost:9000/roadmapapi/delete/${id}`,
+                `https://skill-nepal-backend.vercel.app/roadmapapi/delete/${id}`,
                 {
                     withCredentials: true
                 }
@@ -205,7 +205,7 @@ const UserProfile = () => {
             setError("");
 
             const res = await axios.post(
-                "http://localhost:9000/Authapi/Logoutuser",
+                "https://skill-nepal-backend.vercel.app/Authapi/Logoutuser",
                 {},
                 {
                     withCredentials: true
