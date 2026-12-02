@@ -112,7 +112,7 @@ const Login = () => {
               onSubmit={async (values, { setSubmitting, setStatus }) => {
                 try {
                   const res = await axios.post(
-                    "http://localhost:9000/Authapi/Loginuser",
+                    "https://skill-nepal-backend.vercel.app/Authapi/Loginuser",
                     {
                       email: values.email.trim().toLowerCase(),
                       password: values.password,
